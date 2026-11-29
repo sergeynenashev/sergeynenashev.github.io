@@ -28,6 +28,7 @@
     h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.08; margin: 0; }
     p { color: var(--muted); max-width: 29rem; margin: 1rem 0 1.5rem; }
     a { color: var(--accent); text-underline-offset: .18em; }
+    .downloads { display: flex; flex-wrap: wrap; gap: .5rem; }
     .download {
       display: inline-block;
       background: var(--accent);
@@ -45,7 +46,10 @@
   <main>
     <h1>Дневник музыканта</h1>
     <p>Приложение для музыкальной практики на Android. Засекайте время занятий, следите за темпом и открывайте табулатуры Guitar Pro.</p>
-    <a class="download" href="https://www.rustore.ru/catalog/app/com.snenashev.musicdiary">Открыть в RuStore</a>
+    <div class="downloads">
+      <a class="download" href="https://www.rustore.ru/catalog/app/com.snenashev.musicdiary">Открыть в RuStore</a>
+      <a class="download" href="https://play.google.com/store/apps/details?id=com.snenashev.musicdiary">Открыть в Google Play</a>
+    </div>
     <footer>
       <a href="https://sourcecraft.dev/nofatya/musicdiary/browse/privacy.md?rev=main">Политика конфиденциальности</a>
       <a href="mailto:nofatya@yandex.ru">Поддержка</a>
