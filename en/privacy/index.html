@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://sergeynenashev.github.io/en/privacy/">
+  <link rel="alternate" hreflang="ru" href="https://sergeynenashev.github.io/privacy/">
+  <link rel="alternate" hreflang="en" href="https://sergeynenashev.github.io/en/privacy/">
+  <title>Privacy Policy — Music Diary</title>
+  <link rel="stylesheet" href="/privacy/style.css">
+</head>
+<body id="top">
+  <header>
+    <a href="/en/">← Music Diary</a>
+    <a href="/privacy/" lang="ru" hreflang="ru">Русский</a>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+<p><strong>Last updated:</strong> December 29, 2026<br>
+<strong>Document version:</strong> 2.1<br>
+<strong>Developer:</strong> Sergei Nenashev<br>
+<strong>Contact:</strong> <a href="mailto:snenashev@gmail.com">snenashev@gmail.com</a></p>
+<details>
+  <summary>Contents</summary>
+  <ol>
+<li><a href="#section-1">What is stored locally on your device</a></li>
+<li><a href="#section-2">Advertising</a></li>
+<li><a href="#section-3">Attribution and feature statistics (MyTracker)</a></li>
+<li><a href="#section-4">Offline processing of attached files</a></li>
+<li><a href="#section-5">Donations</a></li>
+<li><a href="#section-6">Permissions the app requests</a></li>
+<li><a href="#section-7">Storage, backups, and data sharing</a></li>
+<li><a href="#section-8">Your rights</a></li>
+<li><a href="#section-9">Changes to this policy</a></li>
+<li><a href="#section-10">Contact</a></li>
+  </ol>
+</details>
+
+<p>Music Diary is an Android app that helps musicians track their practice: pieces, exercises, fragments, tempo, and session length. This document explains what data the app processes, why, and how you can control it.</p>
+<h2 id="section-1">1. What is stored locally on your device</h2>
+<p>All data about your practice is stored <strong>only on your device</strong>, in the app's protected folder, and is accessible only to you. The diary itself is never sent anywhere: the only case in which this data leaves your device is if <strong>you yourself</strong> create a backup to a destination you choose (see section 7). The contents of your diary are never shared with the ad network or with the install-attribution service (see sections 2 and 3).</p>
+<p>This includes:</p>
+<ul>
+<li>the list of pieces and exercises, including titles, composers, key, tuning, target tempos, and notes;</li>
+<li>fragments of pieces and exercises, measure ranges, and numbering;</li>
+<li>practice session history: duration, selected blocks, BPM changes, mood, and notes;</li>
+<li>photos of scores that you take inside the app or import from your gallery;</li>
+<li>session audio recordings you make with the &quot;Record&quot; button on the active-session screen;</li>
+<li>arbitrary files (PDF, MP3, images, Guitar Pro <code>.gp/.gp3-7/.gpx</code>) that you attach to pieces, exercises, or fragments;</li>
+<li>external links that you attach to pieces, exercises, or fragments;</li>
+<li>app settings (theme, BPM step, default tuning, and so on).</li>
+</ul>
+<p>Uninstalling the app automatically deletes all of this data.</p>
+<h2 id="section-2">2. Advertising</h2>
+<p>Starting with version 0.5.0, the app <strong>shows ads</strong>. Ads are served by the <strong>Yandex Advertising Network (YAN)</strong> through the Yandex Mobile Ads SDK bundled into the app.</p>
+<p><strong>Where ads appear:</strong> on the History screen (inline in the list) and on the session summary screen. There are no ads during an active practice session or in the create/edit forms.</p>
+<p><strong>Which version you have.</strong> Starting with 0.8.0, the RuStore build has an “Install attribution” switch in Settings. Google Play and earlier builds have a “Personalized ads” switch.</p>
+<p><strong>What the ad network receives.</strong> To select and display ads, the Yandex SDK contacts Yandex servers and transmits technical data:</p>
+<ul>
+<li>in Google Play and earlier versions, the <strong>Google advertising ID</strong> if available on your device;</li>
+<li>IP address — from it the recipient, like any server on the internet, can approximately determine the country and city; precise location is not transmitted, and the app requests no permission to access it;</li>
+<li>technical information about the device and app (model, OS version, language, screen parameters, app version);</li>
+<li>information about ad impressions, clicks, and loading errors.</li>
+</ul>
+<p><strong>What is NOT sent to the ad network:</strong> the contents of your diary — pieces, exercises, fragments, notes, session history, tempos, photos, and attached files. That data stays on your device (see section 1) and is never sent to the ad network.</p>
+<p><strong>RuStore from 0.8.0.</strong> Before starting the ad SDK, the app enables age restrictions and disables personalization and location tracking. The AD_ID permission is excluded. Ad delivery and measurement still require network requests that expose the IP address and technical information about the device and app to Yandex. The SDK includes AppMetrica for ad operations. The RuStore build ignores any previous personalization choice stored on the device. If you switch back to Google Play with the same local data, that choice applies again.</p>
+<p><strong>Google Play and earlier versions.</strong> On first launch the app asks for your consent to <strong>personalized</strong> advertising; the same choice governs install attribution (section 3), which the request itself states explicitly. The request is shown once: right after the intro tour, or — if the tour does not run (for example, you updated from an earlier version and had already taken it) — on the very first screen. Your answer is remembered — a refusal included — and the same question is not asked again. <strong>The exception is a material change in what is collected:</strong> if a new data recipient, a new purpose, or a new transmitted parameter appears, the text of the request is updated and consent is asked again — of everyone, including those who refused before. Until you answer the new text the new purpose does not operate, and your earlier choice keeps applying only to what you had already been asked about. That is exactly what happened with install attribution (section 3): consent given in version 0.5.0 to a question about advertising alone does not count for the tracker, so after updating the request appears once more — including for those who declined back then. Your choice is passed to the SDK. You can change it at any time: <code>Settings → Personalized ads</code>. If personalization is off, ads are still shown but are selected without using an advertising profile. <strong>Ads cannot be switched off entirely in the current version.</strong></p>
+<p>You can reset or delete your advertising identifier through the system: <code>Android Settings → Privacy → Ads</code>.</p>
+<p>Yandex's processing of this data is governed by its own documents: <a href="https://yandex.com/legal/confidential/">https://yandex.com/legal/confidential/</a>.</p>
+<p>The app uses no other ad networks. For the install-attribution service, see section 3.</p>
+<h2 id="section-3">3. Attribution and feature statistics (MyTracker)</h2>
+<p><strong>RuStore from 0.8.0.</strong> On your first launch of this build, we ask separately for permission to measure install sources after the introduction. We remember your choice, including a refusal. Change it under Settings → Install attribution. This choice does not affect ads. We do not use answers from the other build. We enable KidMode before starting MyTracker.</p>
+<p>MyTracker (VK) measures install sources. The optional feature study requires a separate choice.</p>
+<p>Feature statistics. When available, the app offers new and existing users a separate, unchecked option. Previous consent does not enable it. With permission for both install attribution and statistics, the app sends MyTracker (VK) codes for new actions to help improve the diary. These indicate the store build, days of use, practice starts, saves and discards, use of the resume card, plans, metronome, ranges, recording, tabs, trainer, history and charts, and adding pieces or exercises. This continues until you turn it off. For new empty diaries joining in the first 28 days of the study, we also measure entry, first and second practices and returns to the same passage for up to 14 calendar days. Matching happens on your device. We send no earlier history, titles, notes, audio, BPM values, measure numbers or diary IDs. The SDK processes technical data, including IP address and identifiers. This choice does not affect ads or access to features. Turning off either permission in Settings or importing a ZIP backup stops new events and deletes local participation data. Enabling attribution alone does not resume statistics. The SDK may send previously accepted events later.</p>
+<p><strong>Data MyTracker may receive with permission</strong></p>
+<ul>
+<li>App Set ID if available to the SDK. Google Play and earlier versions may also share the Google Advertising ID (GAID). The RuStore build uses the restricted SDK mode and excludes the AD_ID permission.</li>
+<li>the install referrer if provided by Google Play.</li>
+<li><strong>app launch events and session length</strong> — how many times the app was opened and how long it was on screen; without screen contents. Feature events require additional permission;</li>
+<li><strong>IP address</strong> — transmitted by the very fact of a network request;</li>
+<li><strong>technical information about the device and app</strong> — model, OS version, language, screen parameters, app version;</li>
+<li><strong>battery level and readings from a few sensors</strong> (gyroscope, magnetometer, barometer) — MyTracker uses them as signs of a real device, to detect fraudulent installs;</li>
+<li><strong>an install identifier</strong> — a random UUID generated on your device when the tracker first starts, kept until the app is uninstalled.</li>
+</ul>
+<p><strong>What is NOT sent to MyTracker:</strong> the contents of your diary — pieces, exercises, fragments, notes, session history, tempos, mood, photos, and attached files. All of it stays on your device (see section 1). Your location coordinates are not sent: geodata collection is explicitly disabled in the tracker's configuration, and the app requests no location permissions at all — so the system gives the tracker neither coordinates nor information about Wi-Fi networks and cell towers. <strong>A clarification for accuracy:</strong> from the IP address, which is transmitted by the very fact of a network request (it is in the list above), the recipient can approximately — at the level of country and city — determine where the request came from. This is not device geolocation and not a separately collected field, but Google Play rules require such approximate location to be disclosed on a par with real location, and we disclose it — both here and in the Data Safety form. Collection of device-environment data (those same Wi-Fi networks and cell towers) is disabled in the tracker's configuration by a separate switch, independently of permissions. Purchase tracking is likewise disabled (there are no in-app purchases, and the corresponding module is excluded from the build), as is the preinstall check.</p>
+<p><strong>Consent and control.</strong> In Google Play and earlier builds, Settings → Personalized ads controls both MyTracker and ad personalization. In RuStore, the choice applies only to MyTracker. The following rules apply to both builds.</p>
+<ul>
+<li>while you <strong>have not answered</strong> the consent request — the tracker does not start and sends nothing;</li>
+<li>if you <strong>declined</strong> — the tracker does not start and sends nothing;</li>
+<li>if you <strong>agreed</strong> — the tracker starts and begins transmitting the data listed above;</li>
+<li>if you agreed <strong>in version 0.5.0</strong>, where the question was about advertising alone — the tracker does <strong>not</strong> start, even with the switch on, until you answer the updated request (see section 2).</li>
+</ul>
+<p>If you decline, the tracker stays off. Turning the switch on after answering the current prompt allows MyTracker to start immediately.</p>
+<p><strong>A limitation we state honestly.</strong> The bundled SDK version (MyTracker 3.6.0) offers no programmatic way to stop a tracker that has already started — it has no consent-revocation API. So if you withdraw consent <strong>after</strong> the tracker has started, collection stops not immediately but <strong>from the next app launch</strong>: on startup the app re-checks your choice and the tracker simply never comes up. This limitation does not apply to advertising — personalization there is switched off at once.</p>
+<p>You can reset or delete your advertising identifier through the system: <code>Android Settings → Privacy → Ads</code>.</p>
+<p>MyTracker's processing of this data is governed by its own documents: <a href="https://tracker.my.com/en/legal/privacy-policy">https://tracker.my.com/en/legal/privacy-policy</a>. In the terms of those documents MyTracker acts as a data processor and the app developer as the data controller.</p>
+<p>The app uses no other standalone analytics systems.</p>
+<p><strong>A clarification for accuracy.</strong> The Yandex Mobile Ads SDK (section 2) brings with it its own internal component, <strong>AppMetrica</strong> — it ships inside that ad SDK and serves the SDK's own operation (ad delivery, impression and ad-revenue accounting, diagnostics). It is not a service separate from the ad network, and it is not analytics of your practice: the app sets up no AppMetrica key of its own, writes no events into it, and sends it nothing about your diary. The technical data it handles is the same data listed in section 2 and falls under the same processing on Yandex's side.</p>
+<h2 id="section-4">4. Offline processing of attached files</h2>
+<p>Viewing and playing Guitar Pro tablature is implemented with the bundled open-source library <strong>AlphaTab</strong> (MPL-2.0). File parsing, notation/tablature rendering, and synthesizer audio all happen <strong>locally on your device</strong>; your <code>.gp</code> files are not sent to AlphaTab's servers or to any other service. All notation, fonts, and the bundled SoundFont ship with the app.</p>
+<h2 id="section-5">5. Donations</h2>
+<p>The home screen has a &quot;Support the developer&quot; button that opens the <a href="https://pay.cloudtips.ru/p/7a26a718">CloudTips</a> page in an external browser or mobile app. Any donation transactions happen <strong>entirely on CloudTips' side</strong>; the app receives no information about the fact, amount, or status of a payment. CloudTips terms: <a href="https://cloudtips.ru/privacy">https://cloudtips.ru/privacy</a>.</p>
+<h2 id="section-6">6. Permissions the app requests</h2>
+<table>
+<thead>
+<tr>
+<th scope="col">Permission</th>
+<th scope="col">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POST_NOTIFICATIONS</code> (Android 13+)</td>
+<td>Showing the active session status in the notification shade so the timer is not lost.</td>
+</tr>
+<tr>
+<td><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+<td>Keeps the session timer running while the app is minimized.</td>
+</tr>
+<tr>
+<td><code>WAKE_LOCK</code></td>
+<td>Keeps the screen awake during active practice (if enabled in settings).</td>
+</tr>
+<tr>
+<td><code>RECORD_AUDIO</code> (requested on demand)</td>
+<td>Recording the sound of a practice session — only when you tap &quot;Record&quot; on the session screen yourself. Recordings are kept in the app's protected folder, are never transmitted anywhere, and can be deleted by you at any time. The guitar drill uses the microphone to identify notes while the drill is open and active. Audio is processed on the device, never saved or sent anywhere. Only answers and response times are kept in drill history.</td>
+</tr>
+<tr>
+<td><code>FOREGROUND_SERVICE_MICROPHONE</code></td>
+<td>So a recording you started is not interrupted while the app is minimized or the screen is off. Declared only while recording, not for the whole session.</td>
+</tr>
+<tr>
+<td>Camera (requested on demand)</td>
+<td>Photographing a score — only when you tap &quot;Take photo&quot; yourself.</td>
+</tr>
+<tr>
+<td>Gallery and files (<code>PickVisualMedia</code>, <code>OpenDocument</code>)</td>
+<td>Importing photos and attaching files — only at the moment you choose them.</td>
+</tr>
+<tr>
+<td><code>android.hardware.usb.host</code> (optional)</td>
+<td>Sending MIDI Clock to a connected pedal/looper to synchronize tempo.</td>
+</tr>
+<tr>
+<td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+<td>Loading ads (section 2), sending attribution data and separately authorized feature statistics to MyTracker (section 3), and uploading backups to the storage you choose (section 7).</td>
+</tr>
+<tr>
+<td><code>com.google.android.gms.permission.AD_ID</code></td>
+<td>Google Play and earlier builds only. Access to the advertising identifier — for showing ads (section 2) and for install attribution (section 3). Added by the ad SDK; the attribution SDK requires the same permission and adds no new ones.</td>
+</tr>
+<tr>
+<td><code>RECEIVE_BOOT_COMPLETED</code></td>
+<td>Restoring the automatic backup schedule after the device restarts.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">7. Storage, backups, and data sharing</h2>
+<ul>
+<li>Local data is stored on the device until you delete it manually or uninstall the app.</li>
+<li><strong>Backups.</strong> On your command (or on a schedule, if you enable one) the app can save a full backup — database, photos, session audio recordings, and attached files — to a location <strong>you</strong> choose: a folder on your device or in the cloud via the system folder picker, or a WebDAV server whose address and credentials you provide. The data goes <strong>only where you send it</strong>; the developer has no access to that storage and receives no copies. WebDAV credentials are stored encrypted on your device. Scheduled automatic backups can be turned off in settings.</li>
+<li><strong>Sharing with third parties.</strong> Apart from the ad network (section 2, depending on the build), MyTracker (section 3 — only in builds with MyTracker and with your consent), and the backup storage you choose yourself, the app shares your data with no one. The contents of your diary are never sent to the developer and are not stored on the developer's servers — the app has no backend.</li>
+</ul>
+<h2 id="section-8">8. Your rights</h2>
+<p>You can at any time:</p>
+<ul>
+<li><strong>Export your data</strong> — <code>Settings → Export JSON</code> saves all your local records to a file.</li>
+<li><strong>Delete your data</strong> — uninstalling the app removes all local app data from your device.</li>
+<li><strong>Ask questions</strong> — write to the developer at <a href="mailto:snenashev@gmail.com">snenashev@gmail.com</a>. Response within 30 days.</li>
+</ul>
+<p>For users in the Russian Federation, these rights are provided in accordance with Federal Law No. 152-FZ &quot;On Personal Data&quot;.</p>
+<h2 id="section-9">9. Changes to this policy</h2>
+<p>Material changes to this policy will be reflected in an app update, with the document version bumped in the header and in <code>Settings → Privacy → Privacy Policy</code>.</p>
+<p>If the change is material — a new data recipient, a new purpose, or a new transmitted parameter appears — the document version is not the end of it: we <strong>ask for consent again</strong>. The text of the request is updated, answers given to the previous text no longer count for the new purpose, and until you answer, the new purpose does not operate (see section 2 for details). The rule also works the other way round: rewording alone, with no change to what is collected, does <strong>not</strong> trigger a new request — we do not think it right to interrupt you with a dialog when nothing has changed for you.</p>
+<p>The current version is always available:</p>
+<ul>
+<li>inside the app (Account → Privacy Policy);</li>
+<li>at the permanent link: <a href="https://sergeynenashev.github.io/en/privacy/">https://sergeynenashev.github.io/en/privacy/</a>.</li>
+</ul>
+<h2 id="section-10">10. Contact</h2>
+<p><strong>Developer:</strong> Sergei Nenashev<br>
+<strong>E-mail for requests:</strong> <a href="mailto:snenashev@gmail.com">snenashev@gmail.com</a><br>
+<strong>Response time:</strong> up to 30 business days.</p>
+  </main>
+  <footer>
+    <a href="#top">Back to top ↑</a>
+    <a href="/privacy/" lang="ru" hreflang="ru">Русский</a>
+  </footer>
+</body>
+</html>

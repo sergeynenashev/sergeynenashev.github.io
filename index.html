@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Дневник музыканта для Android. Таймер занятий, история темпа и просмотр табулатур.">
+  <link rel="canonical" href="https://sergeynenashev.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://sergeynenashev.github.io/">
+  <link rel="alternate" hreflang="en" href="https://sergeynenashev.github.io/en/">
   <title>Дневник музыканта</title>
   <style>
     :root {
@@ -24,7 +27,8 @@
       color: var(--text);
       font: 1rem/1.65 system-ui, sans-serif;
     }
-    main { max-width: 34rem; padding: 2rem 1.5rem; }
+    main { width: min(34rem, 100%); box-sizing: border-box; padding: 2rem 1.5rem; }
+    nav { text-align: right; margin-bottom: 1.5rem; }
     h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.08; margin: 0; }
     p { color: var(--muted); max-width: 29rem; margin: 1rem 0 1.5rem; }
     a { color: var(--accent); text-underline-offset: .18em; }
@@ -44,6 +48,7 @@
 </head>
 <body>
   <main>
+    <nav><a lang="en" hreflang="en" href="/en/">English</a></nav>
     <h1>Дневник музыканта</h1>
     <p>Приложение для музыкальной практики на Android. Засекайте время занятий, следите за темпом и открывайте табулатуры Guitar Pro.</p>
     <div class="downloads">
@@ -51,7 +56,7 @@
       <a class="download" href="https://play.google.com/store/apps/details?id=com.snenashev.musicdiary">Открыть в Google Play</a>
     </div>
     <footer>
-      <a href="https://sourcecraft.dev/nofatya/musicdiary/browse/privacy.md?rev=main">Политика конфиденциальности</a>
+      <a href="/privacy/">Политика конфиденциальности</a>
       <a href="mailto:nofatya@yandex.ru">Поддержка</a>
     </footer>
   </main>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Music Diary for Android. Time your practice, track tempo changes and read guitar tabs.">
+  <link rel="canonical" href="https://sergeynenashev.github.io/en/">
+  <link rel="alternate" hreflang="ru" href="https://sergeynenashev.github.io/">
+  <link rel="alternate" hreflang="en" href="https://sergeynenashev.github.io/en/">
+  <title>Music Diary</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: light-dark(#fcfbf8, #1e1e1c);
+      --text: light-dark(#1b1b1f, #e6e1d9);
+      --muted: light-dark(#47474e, #c9c5bb);
+      --accent: light-dark(#34478c, #b7c2ff);
+      --on-accent: light-dark(#fff, #17265e);
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    main { width: min(34rem, 100%); box-sizing: border-box; padding: 2rem 1.5rem; }
+    nav { text-align: right; margin-bottom: 1.5rem; }
+    h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.08; margin: 0; }
+    p { color: var(--muted); max-width: 29rem; margin: 1rem 0 1.5rem; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    .downloads { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .download {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--on-accent);
+      padding: .55rem 1rem;
+      border-radius: 1.5rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .download:hover { text-decoration: underline; }
+    footer { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a lang="ru" hreflang="ru" href="/">Русский</a></nav>
+    <h1>Music Diary</h1>
+    <p>A practice journal for Android. Time your sessions, track your tempo and open Guitar Pro tabs.</p>
+    <div class="downloads">
+      <a class="download" href="https://www.rustore.ru/catalog/app/com.snenashev.musicdiary">Get it on RuStore</a>
+      <a class="download" href="https://play.google.com/store/apps/details?id=com.snenashev.musicdiary">Get it on Google Play</a>
+    </div>
+    <footer>
+      <a href="/en/privacy/">Privacy Policy</a>
+      <a href="mailto:nofatya@yandex.ru">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
